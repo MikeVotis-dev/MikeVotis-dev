@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Michael Votis</h1>
+<h1 align="center">Hi 👋, I'm Michail Votis</h1>
 <h3 align="center">A passionate frontend and backend developer from Greece</h3>
 
 <p align="center">
